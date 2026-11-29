@@ -59,3 +59,9 @@ header.site {
 .cards a{text-decoration:none}
 .cards a:hover,.cards a:focus{text-decoration:underline}
 .cards a::after{content:"";position:absolute;inset:0}
+
+/* Numbered course lessons as cards */
+.lessons{grid-template-columns:1fr;counter-reset:lesson;gap:.6rem}
+.lessons li{counter-increment:lesson;padding-left:3.4rem;min-height:3.4rem}
+.lessons li::before{content:counter(lesson);position:absolute;left:.85rem;top:.85rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:var(--bg);font:700 .95rem/1.9rem Arial,Helvetica,sans-serif;text-align:center}
+@media(min-width:40rem){.lessons{grid-template-columns:1fr 1fr}}
