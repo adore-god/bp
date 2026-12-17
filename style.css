@@ -65,6 +65,8 @@ header.site {
 .cards a{text-decoration:none}
 .cards a:hover,.cards a:focus{text-decoration:underline}
 .cards a::after{content:"";position:absolute;inset:0}
+/* A second link inside a box keeps to its own words, so the box still opens the title link */
+.cards li>a{position:relative;z-index:2;display:block;width:fit-content}
 
 /* Numbered course lessons as cards */
 .lessons{grid-template-columns:1fr;counter-reset:lesson;gap:.6rem}
