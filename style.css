@@ -73,3 +73,9 @@ header.site {
 .lessons li{counter-increment:lesson;padding-left:3.4rem;min-height:3.4rem}
 .lessons li::before{content:counter(lesson);position:absolute;left:.85rem;top:.85rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:var(--bg);font:700 .95rem/1.9rem Arial,Helvetica,sans-serif;text-align:center}
 @media(min-width:40rem){.lessons{grid-template-columns:1fr 1fr}}
+
+/* Hint box: a short "from your side" note, set apart from the lesson text */
+.hint{position:relative;margin:1.5rem 0;padding:.8rem 1.1rem .8rem 3.4rem;border:2px dashed var(--accent);border-radius:.5rem;background:var(--bg);font:1rem/1.55 Arial,Helvetica,sans-serif}
+.hint::before{content:"\1F4A1";position:absolute;left:.9rem;top:.65rem;font-size:1.6rem;line-height:1}
+.hint strong{display:block;margin-bottom:.2rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hint p{margin:0;max-width:60ch}
